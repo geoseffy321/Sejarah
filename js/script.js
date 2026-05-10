@@ -1,4 +1,5 @@
 const darkMode = document.getElementById("darkmode");
+<<<<<<< HEAD
 const body = document.body;
 const textElement = document.getElementById("changing-text");
 
@@ -69,3 +70,15 @@ const observer = new IntersectionObserver((entries) => {
 teamBoxes.forEach(box => {
     observer.observe(box);
 }); 
+=======
+    darkMode.addEventListener("click", () => {
+        document.body.classList.toggle("dark");
+
+        // ganti icon
+        if (document.body.classList.contains("dark")) {
+            darkMode.classList.replace("bx-moon", "bx-sun");
+        } else {
+            darkMode.classList.replace("bx-sun", "bx-moon");
+        }
+    });
+>>>>>>> 27a02a96ab50abef65a79b72d39f04ec7bacb77c

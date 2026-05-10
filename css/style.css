@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 /* --- RESET & DASAR --- */
+=======
+>>>>>>> 27a02a96ab50abef65a79b72d39f04ec7bacb77c
 * {
     margin: 0;
     padding: 0;
@@ -10,30 +13,46 @@
     font-family: "Poppins", sans-serif;
 }
 
+<<<<<<< HEAD
 /* --- VARIABEL WARNA --- */
+=======
+>>>>>>> 27a02a96ab50abef65a79b72d39f04ec7bacb77c
 :root {
     --bg-color: #ffffff;
     --text-color: #000000;
     --main-color: #00bcd4;
+<<<<<<< HEAD
     --hover: hsl(187, 100%, 42%);
     --header-bg: #ffffff;
     --header-shadow: -3px -3px 7px #ffffff73, 2px 2px 5px rgba(94, 104, 121, 0.288);
+=======
+    --hover: #00bcd4;
+>>>>>>> 27a02a96ab50abef65a79b72d39f04ec7bacb77c
 }
 
 body.dark {
     --bg-color: #0f172a;
     --text-color: #ffffff;
+<<<<<<< HEAD
     --header-bg: #1e293b;
     --header-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+=======
+>>>>>>> 27a02a96ab50abef65a79b72d39f04ec7bacb77c
 }
 
 body {
     background: var(--bg-color);
     color: var(--text-color);
+<<<<<<< HEAD
     transition: background 0.4s ease, color 0.4s ease;
 }
 
 /* --- HEADER --- */
+=======
+}
+
+/* HEADER UPDATE (PAKAI GRID) */
+>>>>>>> 27a02a96ab50abef65a79b72d39f04ec7bacb77c
 header {
     position: fixed;
     width: 100%;
@@ -43,17 +62,29 @@ header {
     display: grid;
     grid-template-columns: auto 1fr auto;
     align-items: center;
+<<<<<<< HEAD
     background: var(--header-bg);
     padding: 13px 10%;
     transition: 0.3s;
     box-shadow: var(--header-shadow);
+=======
+    background: var(--bg-color);
+    padding: 13px 10%;
+    transition: 0.2s;
+    box-shadow: -3px -3px 7px #ffffff73,
+    2px 2px 5px rgba(94, 104, 121, 0.288);
+>>>>>>> 27a02a96ab50abef65a79b72d39f04ec7bacb77c
 }
 
 header.shadow {
     box-shadow: 0 0 4px rgb(14 55 54 / 15%);
 }
 
+<<<<<<< HEAD
 /* --- LOGO --- */
+=======
+/* LOGO */
+>>>>>>> 27a02a96ab50abef65a79b72d39f04ec7bacb77c
 .logo {
     font-size: 1.61rem;
     font-weight: 600;
@@ -64,32 +95,43 @@ header.shadow {
     color: var(--main-color);
 }
 
+<<<<<<< HEAD
 /* --- NAVBAR & DROPDOWN --- */
+=======
+/* NAVBAR TENGAH */
+>>>>>>> 27a02a96ab50abef65a79b72d39f04ec7bacb77c
 .navbar {
     display: flex;
     justify-content: center;
     gap: 10px;
 }
 
+<<<<<<< HEAD
 .navbar li {
     position: relative; /* Penting untuk posisi dropdown */
 }
 
+=======
+>>>>>>> 27a02a96ab50abef65a79b72d39f04ec7bacb77c
 .navbar a {
     font-size: 1rem;
     padding: 10px 20px;
     color: var(--text-color);
     font-weight: 500;
+<<<<<<< HEAD
     transition: 0.3s;
     display: flex;
     align-items: center;
     gap: 5px;
+=======
+>>>>>>> 27a02a96ab50abef65a79b72d39f04ec7bacb77c
 }
 
 .navbar a:hover {
     color: var(--hover);
 }
 
+<<<<<<< HEAD
 /* Logika Menu Turun ke Bawah */
 .dropdown-menu {
     position: absolute;
@@ -114,10 +156,22 @@ header.shadow {
 }
 
 /* --- DARK MODE ICON --- */
+=======
+/* MENU ICON (kalau nanti dipakai) */
+#menu-icon {
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 10001;
+    display: none;
+}
+
+/* DARK MODE KANAN */
+>>>>>>> 27a02a96ab50abef65a79b72d39f04ec7bacb77c
 #darkmode {
     font-size: 22px;
     cursor: pointer;
     justify-self: end;
+<<<<<<< HEAD
     color: var(--text-color);
 }
 
@@ -304,4 +358,6 @@ body.dark .footer-simple {
     .footer-simple {
         padding: 20px 5%;
     }
+=======
+>>>>>>> 27a02a96ab50abef65a79b72d39f04ec7bacb77c
 }
